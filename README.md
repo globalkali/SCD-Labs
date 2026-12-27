@@ -19,4 +19,4 @@ Lab work for **CSE-301 Software Construction and Development** (Fall 2026).
 | 10 | [Lab-10-GUI-Development-using-AI](Lab-10-GUI-Development-using-AI/) |
 | 11 | [Lab-11-Git-and-GitHub](Lab-11-Git-and-GitHub/) |
 
-Each lab folder contains a `README.md`, the `Lab-Manual.pdf` and a `Code/` folder.
+Each lab folder contains a `README.md` and the `Lab-Manual.pdf`. Labs with code also have a `Code/` folder (Labs 1, 2, 10 and 11 have no `Code/` folder).

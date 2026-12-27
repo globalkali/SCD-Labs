@@ -2,8 +2,8 @@
 
 **Objective:** Project planning documents for the Voice Cloning App team project.
 
-**Contents:** Team charter, Gantt chart, risk tracking and progress report are in Code/.
+**Contents:** Team charter, Gantt chart, risk tracking and progress report are in Documents/.
 
 - `Lab-Manual.pdf` - submitted lab report
-- `Code/` - code and files for this lab
+- `Documents/` - team charter, Gantt chart, risk tracking and progress report
 

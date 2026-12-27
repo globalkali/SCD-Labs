@@ -5,5 +5,4 @@
 **Contents:** This repository (SCD-Labs). Lab-Manual.pdf will be added after the GitHub screenshots are taken.
 
 - `Lab-Manual.pdf` - submitted lab report
-- `Code/` - code and files for this lab
 
