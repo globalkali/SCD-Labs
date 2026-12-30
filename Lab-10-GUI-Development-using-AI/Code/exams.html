@@ -1,0 +1,7 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>eDU Board Student Portal</title>
+<script>
+  var tabs = { seating: "/exams/seating", admit: "/exams/admit", surveys: "/exams/surveys" };
+  location.replace("index.html#" + (tabs[location.hash.slice(1)] || "/exams/results"));
+</script></head>
+<body><a href="index.html#/exams/results">Open this page in the student portal</a></body></html>

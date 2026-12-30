@@ -1,0 +1,7 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>eDU Board Student Portal</title>
+<script>
+  var tabs = { requests: "/services/requests", messages: "/services/messages" };
+  location.replace("index.html#" + (tabs[location.hash.slice(1)] || "/services/tasks"));
+</script></head>
+<body><a href="index.html#/services/tasks">Open this page in the student portal</a></body></html>

@@ -1,0 +1,7 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>eDU Board Student Portal</title>
+<script>
+  var tabs = { advance: "/finance/payments" };
+  location.replace("index.html#" + (tabs[location.hash.slice(1)] || "/finance/ledger"));
+</script></head>
+<body><a href="index.html#/finance/ledger">Open this page in the student portal</a></body></html>
